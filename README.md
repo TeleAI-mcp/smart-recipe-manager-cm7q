@@ -1,2 +1,3 @@
-# smart-recipe-manager-cm7q
-Automated issue comment bot repository
+# Smart Recipe Manager Cm7Q
+
+Automated issue comment bot repository.
